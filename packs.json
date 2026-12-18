@@ -1827,7 +1827,7 @@
       { "src": "assets/packs/identity-governance-hygiene-3.jpg", "alt": "Proposal review: why the finding was raised, confidence, current versus proposed value, and accept, edit, reject, or escalate actions saved to an audit table" },
       { "src": "assets/packs/identity-governance-hygiene-4.jpg", "alt": "Identity 360: one person's access in business terms, a password-only sign-in, and seven attached findings" },
       { "src": "assets/packs/identity-governance-hygiene-5.jpg", "alt": "Identity Agent, a Cortex Agent using Cortex Analyst on a semantic view, summarizing a person's access risk with its SQL, labelled as a Sample AI response" },
-      { "src": "assets/packs/identity-governance-hygiene-6.jpg", "alt": "Decision log: each human decision with the reviewer and time, from the audit table" }
+      { "src": "assets/packs/identity-governance-hygiene-6.jpg", "alt": "Decision log: accept, edit, reject, and escalate decisions with reviewer notes, from the audit table" }
     ],
     "pagesUrl": "https://sfc-gh-gcohen.github.io/sfguide-identity-governance-hygiene/",
     "demoUrl": "https://sfc-gh-gcohen.github.io/sfguide-identity-governance-hygiene/try/",
